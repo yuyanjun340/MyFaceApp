@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">FaceDectAppEx</string>
+
+    <string name="hint_name">输入姓名（注册时使用）</string>
+    <string name="hint_username">用户名（默认 admin）</string>
+    <string name="hint_password">密码（默认 123456）</string>
+    <string name="auth_failed">用户名或密码错误</string>
+    <string name="pick_image">选择图片</string>
+    <string name="register_face">注册人脸</string>
+    <string name="recognize">识别</string>
+
+    <string name="result_placeholder">请选择一张含人脸的照片</string>
+    <string name="loading_models">正在加载模型…</string>
+    <string name="models_ready">模型就绪，请选择图片</string>
+    <string name="models_failed">模型加载失败：%1$s</string>
+
+    <string name="no_face">未检测到人脸</string>
+    <string name="detected_faces">检测到 %1$d 张人脸</string>
+    <string name="processing">处理中…</string>
+
+    <string name="enter_name">请先输入姓名</string>
+    <string name="pick_first">请先选择一张图片</string>
+    <string name="registered">已注册：%1$s</string>
+    <string name="register_empty_store">请先注册至少一张人脸</string>
+    <string name="unknown">未知</string>
+    <string name="recognize_summary">识别结果：</string>
+
+    <string name="open_camera">打开摄像头识别</string>
+    <string name="camera_switch">切换摄像头</string>
+    <string name="camera_permission_denied">需要相机权限才能识别</string>
+    <string name="camera_loading">正在加载模型…</string>
+    <string name="camera_empty_store">尚未注册人脸，请先在主页注册</string>
+    <string name="camera_no_store_faces">未注册人脸，仅显示检测框</string>
+    <string name="camera_no_face">未检测到人脸</string>
+    <string name="camera_detected">检测到 %1$d 张人脸</string>
+    <string name="camera_detected_names">检测到 %1$d 张人脸：%2$s</string>
+    <string name="camera_front">前置摄像头</string>
+    <string name="camera_back">后置摄像头</string>
+    <string name="camera_open_failed">相机启动失败：%1$s</string>
+</resources>
